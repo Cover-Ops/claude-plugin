@@ -4,7 +4,7 @@
   "description": "CoverOps in Claude Code: which cloud resources waste money, what to fix first with the exact command and rollback, team and month costs in rupees. Read only.",
   "author": { "name": "CoverOps", "url": "https://coverops.dev" },
   "homepage": "https://platform.coverops.dev/help/ai-tools",
-  "repository": "https://github.com/coverops/claude-plugin",
+  "repository": "https://github.com/Cover-Ops/claude-plugin",
   "license": "MIT",
   "keywords": ["finops", "cloud cost", "aws", "kubernetes", "mcp"]
 }

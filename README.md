@@ -7,7 +7,7 @@ It reads only. Nothing in your cloud or in CoverOps changes.
 ## Install
 
 ```
-/plugin marketplace add coverops/claude-plugin
+/plugin marketplace add Cover-Ops/claude-plugin
 /plugin install coverops@coverops
 ```
 

@@ -5,6 +5,6 @@
   "description": "Cloud waste, costs and fixes for your AWS, Azure and Kubernetes estate, read only.",
   "version": "1.0.0",
   "websiteUrl": "https://platform.coverops.dev/help/ai-tools",
-  "repository": { "url": "https://github.com/coverops/claude-plugin", "source": "github" },
+  "repository": { "url": "https://github.com/Cover-Ops/claude-plugin", "source": "github" },
   "remotes": [{ "type": "streamable-http", "url": "https://api.coverops.dev/mcp" }]
 }
