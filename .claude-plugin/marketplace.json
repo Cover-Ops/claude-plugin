@@ -1,0 +1,11 @@
+{
+  "name": "coverops",
+  "owner": { "name": "CoverOps", "url": "https://coverops.dev" },
+  "plugins": [
+    {
+      "name": "coverops",
+      "source": "./plugins/coverops",
+      "description": "Ask about cloud waste, costs and fixes from Claude Code. Read only."
+    }
+  ]
+}
