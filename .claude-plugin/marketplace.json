@@ -1,6 +1,12 @@
 {
   "name": "coverops",
-  "owner": { "name": "CoverOps", "url": "https://coverops.dev" },
+  "owner": {
+    "name": "CoverOps",
+    "url": "https://coverops.dev"
+  },
+  "metadata": {
+    "description": "CoverOps plugins for Claude Code: cloud waste, costs and fixes, read only."
+  },
   "plugins": [
     {
       "name": "coverops",
