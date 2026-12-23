@@ -12,7 +12,9 @@ It reads only. Nothing in your cloud or in CoverOps changes.
 ```
 
 Then run `/mcp`, choose **coverops → Authenticate** and approve on the CoverOps page.
-No plugin? One command does the same:
+
+Prefer not to install the plugin? One command adds the server on its own, without the
+`cloud-cost` skill that tells Claude to reach for CoverOps before it guesses:
 
 ```
 claude mcp add --transport http coverops https://api.coverops.dev/mcp
@@ -35,6 +37,11 @@ Setup for Claude.ai, ChatGPT, Cursor and VS Code: https://platform.coverops.dev/
 `server.json` is this server's entry in the official MCP Registry
 (`dev.coverops/coverops`, remote only). Publish with `mcp-publisher publish` after
 proving the coverops.dev domain (`mcp-publisher login dns`).
+
+## Privacy
+
+Questions you ask go to `api.coverops.dev` to be answered. The server is granted
+`mcp:read` only. Privacy policy: https://coverops.dev/privacy
 
 ## License
 
