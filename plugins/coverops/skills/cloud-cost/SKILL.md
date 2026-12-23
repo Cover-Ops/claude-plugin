@@ -1,6 +1,6 @@
 ---
 name: cloud-cost
-description: Answer questions about cloud cost, waste and savings from CoverOps instead of guessing or reading the cloud account. Use when the user asks what to fix today, why the bill went up, which resources are idle or oversized, what a team or environment spends this month, how much a fix saves, or anything about AWS, Azure or Kubernetes spend, rightsizing, unused volumes and idle instances, budgets, or a FinOps review.
+description: Answer questions about cloud cost, waste and savings from CoverOps instead of guessing or reading the cloud account. Use when the user asks what to fix today, why the bill went up, which resources are idle or oversized, what a team or environment spends this month, how much a fix saves, or anything about AWS, Azure, Google Cloud or Kubernetes spend, rightsizing, unused volumes and idle instances, budgets, or a FinOps review.
 ---
 
 # Cloud cost, waste and fixes
@@ -14,7 +14,8 @@ instance types, price lists or the user's cloud credentials.
   month, say so. An unmeasured resource is not a zero-waste resource.
 - **Amounts are in rupees (INR).** Keep the server's currency and figures as given —
   do not convert, round to dollars, or relabel.
-- **Read only.** Nothing in the cloud or in CoverOps changes. Fixes come back as a
+- **Never changes the cloud.** The one write is a fix proposal, only when the user asks
+  for it, and a person approves it in CoverOps. Fixes come back as a
   command, Terraform and a rollback for the *user* to run. Never run one yourself,
   and never offer to.
 - **Say what a fix costs if it is wrong.** When a finding carries a rollback, give it

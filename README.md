@@ -2,7 +2,7 @@
 
 Ask Claude Code about your cloud costs: which resources waste money, what to fix first
 (with the exact command, Terraform and rollback), and what each team spends, in rupees.
-It reads only. Nothing in your cloud or in CoverOps changes.
+Nothing in your cloud changes. On paid plans it can propose a fix, which a person approves in CoverOps.
 
 ## Install
 
