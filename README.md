@@ -30,7 +30,8 @@ claude mcp add --transport http coverops https://api.coverops.dev/mcp
 Your sign-in acts as you, with your CoverOps role. Every plan includes it; the free
 plan answers findings and savings questions (100 calls a day per organisation).
 
-Setup for Claude.ai, ChatGPT, Cursor and VS Code: https://platform.coverops.dev/help/ai-tools
+Setup for Claude.ai, ChatGPT, Cursor and VS Code: https://coverops.dev/ai-tools
+Your personal keys and the usage log are in the console: https://platform.coverops.dev/help/ai-tools
 
 ## MCP Registry
 
