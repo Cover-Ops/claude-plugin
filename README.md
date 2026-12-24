@@ -2,7 +2,8 @@
 
 Ask Claude Code about your cloud costs: which resources waste money, what to fix first
 (with the exact command, Terraform and rollback), and what each team spends, in rupees.
-Nothing in your cloud changes. On paid plans it can propose a fix, which a person approves in CoverOps.
+Nothing in your cloud changes. On paid plans it can propose a fix, which a person approves in CoverOps. If an owner turns
+it on, it can also raise a ticket for a finding and set a budget.
 
 ## Install
 
