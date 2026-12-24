@@ -15,8 +15,9 @@ instance types, price lists or the user's cloud credentials.
 - **Amounts are in rupees (INR).** Keep the server's currency and figures as given —
   do not convert, round to dollars, or relabel.
 - **Never changes the cloud.** It can propose a fix, which a person approves in CoverOps.
-  Where an owner allows it, `create_ticket` raises an issue and `set_budget` sets a monthly
-  budget. Use any of the three only when the user asks for it, and confirm a budget's
+  Where an owner allows it, `create_ticket` raises an issue, `set_budget` sets a monthly
+  budget and `start_scan` scans one connected account (read only; the cloud's API calls can cost a
+  little). Use any of the four only when the user asks for it, and confirm a budget's
   amount and scope first. Fixes come back as a
   command, Terraform and a rollback for the *user* to run. Never run one yourself,
   and never offer to.

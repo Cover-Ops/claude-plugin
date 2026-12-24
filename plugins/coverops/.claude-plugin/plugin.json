@@ -1,6 +1,6 @@
 {
   "name": "coverops",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "CoverOps in Claude Code: which cloud resources waste money, what to fix first with the exact command and rollback, team and month costs in rupees. Never changes your cloud.",
   "author": { "name": "CoverOps", "url": "https://coverops.dev" },
   "homepage": "https://coverops.dev/ai-tools",
