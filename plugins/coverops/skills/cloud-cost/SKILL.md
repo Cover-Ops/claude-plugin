@@ -1,6 +1,6 @@
 ---
 name: cloud-cost
-description: Answer questions about cloud cost, waste and savings from CoverOps instead of guessing or reading the cloud account. Use when the user asks what to fix today, why the bill went up, which resources are idle or oversized, what a team or environment spends this month, how much a fix saves, or anything about AWS, Azure, Google Cloud or Kubernetes spend, rightsizing, unused volumes and idle instances, budgets, or a FinOps review.
+description: Answer questions about cloud cost, waste and savings from CoverOps instead of guessing or reading the cloud account. Use when the user asks what to fix today, why the bill went up, which resources are idle or oversized, what a team or environment spends this month, how much a fix saves, or anything about AWS, Azure, Google Cloud or Kubernetes spend, rightsizing, unused volumes and idle instances, budgets, or a FinOps review; and who changed, deleted, created or rolled back a Google Cloud resource, and when.
 ---
 
 # Cloud cost, waste and fixes
@@ -23,6 +23,13 @@ instance types, price lists or the user's cloud credentials.
   and never offer to.
 - **Say what a fix costs if it is wrong.** When a finding carries a rollback, give it
   alongside the fix, not on request.
+
+## Who changed what
+
+For "who deleted this", "what changed yesterday" or "who gave them access", call `cloud_history`
+(Google Cloud projects; owners and admins). `via` is the person, `actor` the account they went
+through. Say so when a project is in `notRead`: missing history is not "nothing happened".
+For changes CoverOps itself applied, on any cloud, use `list_changes`.
 
 ## Shortcuts
 
