@@ -27,8 +27,8 @@ instance types, price lists or the user's cloud credentials.
 ## Who changed what
 
 For "who deleted this", "what changed yesterday" or "who gave them access", call `cloud_history`
-(Google Cloud projects; owners and admins). `via` is the person, `actor` the account they went
-through. Say so when a project is in `notRead`: missing history is not "nothing happened".
+(AWS, Azure and Google Cloud; owners and admins). `via` is the person, `actor` the account they went
+through. Say so when an account is in `notRead`: missing history is not "nothing happened".
 For changes CoverOps itself applied, on any cloud, use `list_changes`.
 
 ## Shortcuts
