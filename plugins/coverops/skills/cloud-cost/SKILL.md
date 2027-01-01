@@ -31,6 +31,12 @@ For "who deleted this", "what changed yesterday" or "who gave them access", call
 through. Say so when an account is in `notRead`: missing history is not "nothing happened".
 For changes CoverOps itself applied, on any cloud, use `list_changes`.
 
+## Missing access, and many clients
+
+When figures look incomplete, call `missing_permissions`: it lists the reads the user's cloud refused and the one
+command that allows them, for the user to run. Partners who look after several clients can ask `clients_overview`
+for every client's spend and waste in one answer.
+
 ## Shortcuts
 
 Four ready-made prompts cover the common reviews — prefer them over assembling a
